@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>SYNTHETIC BBC-style business feed (made-up items for tests and the demo)</title>
+<item><title>Acme Foods says sorry for Christmas advert</title><link>https://bbc-sample.test/acme-foods-sorry</link><pubDate>Tue, 15 Dec 2026 06:45:00 GMT</pubDate><description>The firm apologised after viewers called its festive ad tone-deaf.</description></item>
+<item><title>Pied Piper pulls AI-generated ad after backlash</title><link>https://bbc-sample.test/pied-piper-ai-ad</link><pubDate>Tue, 15 Dec 2026 07:05:00 GMT</pubDate><description>The software firm withdrew the commercial, which viewers said looked like &quot;machine-made slop&quot;.</description></item>
+<item><title>Stark Bank doubles down on rebrand despite customer backlash</title><link>https://bbc-sample.test/stark-rebrand</link><pubDate>Tue, 15 Dec 2026 05:50:00 GMT</pubDate><description>The bank&apos;s chief executive said the new look was &quot;here to stay&quot;.</description></item>
+<item><title>Oscorp social media gaffe: brand account posts joke about outage</title><link>https://bbc-sample.test/oscorp-gaffe</link><pubDate>Tue, 15 Dec 2026 06:10:00 GMT</pubDate><description>Oscorp deleted the post but screenshots spread online.</description></item>
+<item><title>Pulled by the weather: shares in Gringotts Bank steady</title><link>https://bbc-sample.test/gringotts</link><pubDate>Tue, 15 Dec 2026 06:15:00 GMT</pubDate><description>Nothing to see here.</description></item>
+</channel></rss>

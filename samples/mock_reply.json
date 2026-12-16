@@ -1,0 +1,92 @@
+{
+ "incidents": [
+  {
+   "item_id": "88b3fdd8d15f",
+   "brand": "Acme Foods",
+   "incident_type": "apology",
+   "brand_response": "apology",
+   "cringe_score": 3,
+   "evidence_quote": "apologises for tone-deaf Christmas advert"
+  },
+  {
+   "item_id": "32e7f35f5f2f",
+   "brand": "Zenith Telecom",
+   "incident_type": "rebrand",
+   "brand_response": "none",
+   "cringe_score": 3,
+   "evidence_quote": "a smudge with a font"
+  },
+  {
+   "item_id": "0916ce845fea",
+   "brand": "Soylent Drinks",
+   "incident_type": "rebrand",
+   "brand_response": "non_apology",
+   "cringe_score": 2,
+   "evidence_quote": "listen to customers"
+  },
+  {
+   "item_id": "b2fb2bf12c24",
+   "brand": "Planet Express",
+   "incident_type": "tone_deaf_ad",
+   "brand_response": "apology",
+   "cringe_score": 2,
+   "evidence_quote": "apologises for ad that mocked late deliveries"
+  },
+  {
+   "item_id": "a299e438cdbd",
+   "brand": "Stark Bank",
+   "incident_type": "rebrand",
+   "brand_response": "doubled_down",
+   "cringe_score": 4,
+   "evidence_quote": "here to stay"
+  },
+  {
+   "item_id": "315e15f8decb",
+   "brand": "Pied Piper",
+   "incident_type": "ai_slop",
+   "brand_response": "pulled",
+   "cringe_score": 4,
+   "evidence_quote": "machine-made slop"
+  },
+  {
+   "item_id": "989a6090fa16",
+   "brand": "Duff Beer",
+   "incident_type": "ad_pulled",
+   "brand_response": "pulled",
+   "cringe_score": 3,
+   "evidence_quote": "missed the mark"
+  },
+  {
+   "item_id": "4795cab50c90",
+   "brand": "Oscorp",
+   "incident_type": "social_gaffe",
+   "brand_response": "apology",
+   "cringe_score": 3,
+   "evidence_quote": "Oscorp apologised profusely to every customer"
+  },
+  {
+   "item_id": "e5e97f98274e",
+   "brand": "Cyberdyne Airlines",
+   "incident_type": "other",
+   "brand_response": "apology",
+   "cringe_score": 3,
+   "evidence_quote": "machine-made slop"
+  },
+  {
+   "item_id": "406c530006f6",
+   "brand": "Krusty Burger",
+   "incident_type": "rebrand",
+   "brand_response": "none",
+   "cringe_score": 9,
+   "evidence_quote": "fans say it looks like a rash"
+  },
+  {
+   "item_id": "147f336afe58",
+   "brand": "Vandelay Industries",
+   "incident_type": "apology",
+   "brand_response": "apology",
+   "cringe_score": 4,
+   "evidence_quote": "Vandelay Industries apologises for ad"
+  }
+ ]
+}

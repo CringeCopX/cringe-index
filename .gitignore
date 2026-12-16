@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+# the decision log is local by default; examples/decisions.sample.tsv is the shipped sample
+decisions.tsv
+!examples/decisions.sample.tsv
+demo-out/
+*.tmp
+state.md
+handoffs/
+runs/

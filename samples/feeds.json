@@ -1,0 +1,29 @@
+{
+ "_comment": "Feeds list for the offline demo and the tests. The files in samples/feeds are SYNTHETIC. The names and ids copy the old built-in feeds so the sample stories stay the same. This is not a claim about those publishers' terms.",
+ "feeds": [
+  {
+   "id": "guardian-advertising",
+   "name": "The Guardian",
+   "type": "general",
+   "url": "https://www.theguardian.com/media/advertising/rss",
+   "tier": "ok",
+   "note": "synthetic sample"
+  },
+  {
+   "id": "guardian-business",
+   "name": "The Guardian",
+   "type": "general",
+   "url": "https://www.theguardian.com/business/rss",
+   "tier": "ok",
+   "note": "synthetic sample"
+  },
+  {
+   "id": "bbc-business",
+   "name": "BBC News",
+   "type": "general",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+   "tier": "ok",
+   "note": "synthetic sample"
+  }
+ ]
+}

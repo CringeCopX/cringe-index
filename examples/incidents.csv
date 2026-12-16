@@ -1,0 +1,8 @@
+id,collected_date,published,brand,incident_type,brand_response,cringe_score,evidence_quote,quote_field,source_name,source_link,source_domain,feed_terms,post_id,source_count,single_source,reviewed,model,schema_version
+88b3fdd8d15f,2026-12-15,2026-12-15T06:00:00Z,Acme Foods,apology,apology,3,apologises for tone-deaf Christmas advert,title,The Guardian,https://guardian-sample.test/acme-foods-apology,guardian-sample.test,ok,,2,false,false,mock,3
+32e7f35f5f2f,2026-12-15,2026-12-15T06:30:00Z,Zenith Telecom,rebrand,none,3,a smudge with a font,summary,The Guardian,https://guardian-sample.test/zenith-rebrand,guardian-sample.test,ok,,1,true,false,mock,3
+0916ce845fea,2026-12-15,2026-12-15T05:30:00Z,Soylent Drinks,rebrand,non_apology,2,listen to customers,summary,The Guardian,https://guardian-sample.test/soylent-logo,guardian-sample.test,ok,,1,true,false,mock,3
+b2fb2bf12c24,2026-12-15,2026-12-15T04:30:00Z,Planet Express,tone_deaf_ad,apology,2,apologises for ad that mocked late deliveries,title,The Guardian,https://guardian-sample.test/planet-express-ad,guardian-sample.test,ok,,1,true,false,mock,3
+a299e438cdbd,2026-12-15,2026-12-15T05:50:00Z,Stark Bank,rebrand,doubled_down,4,here to stay,summary,BBC News,https://bbc-sample.test/stark-rebrand,bbc-sample.test,ok,,1,true,false,mock,3
+315e15f8decb,2026-12-15,2026-12-15T07:05:00Z,Pied Piper,ai_slop,pulled,4,machine-made slop,summary,BBC News,https://bbc-sample.test/pied-piper-ai-ad,bbc-sample.test,ok,,1,true,false,mock,3
+989a6090fa16,2026-12-15,2026-12-14T20:00:00Z,Duff Beer,ad_pulled,pulled,3,missed the mark,summary,The Guardian,https://guardian-sample.test/duff-beer-ad,guardian-sample.test,ok,,1,true,false,mock,3

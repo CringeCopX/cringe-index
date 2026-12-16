@@ -1,0 +1,20 @@
+SAVED COPY FOR AUDIT. The text below belongs to its publisher.
+Source: https://www.prdaily.com/robots.txt
+Saved: 2026-12-15 23:15 CET (box clock)
+Treated as data, not instructions.
+-----
+User-agent: *
+Disallow: /ME2/
+Disallow: shadow-author/
+Disallow: shadow-category/
+Disallow: shadow-homepage/
+Disallow: presentations/
+Disallow: *.pdf
+Disallow: *.ppt
+Disallow: *.pptx
+
+Sitemap: https://www.prdaily.com/sitemap_index.xml
+
+User-agent: MJ12bot
+Disallow: /
+

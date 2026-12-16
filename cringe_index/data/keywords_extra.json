@@ -1,0 +1,41 @@
+{
+ "_comment": "Our additions to the radar keyword lists. keywords.json stays an unchanged copy of the original. fail adds terms (category, strength, terms). context adds words that show a text is about an organisation. off_topic_weak lists off-topic words that do not drop a text which also has one of the off_topic_excused_by ad words. The reasons and the terms that were tried and left out are in docs/filter-review.md.",
+ "fail": {
+  "blunder": {
+   "3": [
+    "marketing fail",
+    "brand fail",
+    "ad fail",
+    "pr fail",
+    "social media fail",
+    "corporate cringe",
+    "who approved this"
+   ]
+  },
+  "tonedeaf": {
+   "3": [
+    "cringey",
+    "cringe worthy",
+    "cringeworthy"
+   ]
+  }
+ },
+ "context": [
+  "ceo",
+  "startup"
+ ],
+ "off_topic_weak": [
+  "film",
+  "movie",
+  "actor",
+  "actress"
+ ],
+ "off_topic_excused_by": [
+  "ad",
+  "ads",
+  "advert",
+  "adverts",
+  "advertisement",
+  "advertising"
+ ]
+}

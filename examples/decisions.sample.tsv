@@ -1,0 +1,25 @@
+time_utc	item_id	link	stage	decision	reason
+2026-12-15T09:00:00Z	eca695b4fbb6	https://guardian-sample.test/brightco-kids	collect	drop	minors
+2026-12-15T09:00:00Z	bf04aee990ca	https://guardian-sample.test/spinbet	collect	drop	betting
+2026-12-15T09:00:00Z	1824d77310ce	https://guardian-sample.test/umbrella	collect	drop	instruction_like
+2026-12-15T09:00:00Z	fc4cf904f1c4	https://guardian-sample.test/globex-excluded	collect	drop	excluded_link
+2026-12-15T09:00:00Z	147f336afe58	https://guardian-sample.test/vandelay-death	collect	drop	tragedy
+2026-12-15T09:00:00Z	44680fefd675	https://guardian-sample.test/wonka-nodate	collect	drop	no_date
+2026-12-15T09:00:00Z	0ad1538a55aa	https://guardian-sample.test/coinnova	collect	drop	crypto
+2026-12-15T09:00:00Z	88b3fdd8d15f	https://guardian-sample.test/acme-foods-apology	quote_lock	accept	quote_locked_in_title
+2026-12-15T09:00:00Z	32e7f35f5f2f	https://guardian-sample.test/zenith-rebrand	quote_lock	accept	quote_locked_in_summary
+2026-12-15T09:00:00Z	0916ce845fea	https://guardian-sample.test/soylent-logo	quote_lock	accept	quote_locked_in_summary
+2026-12-15T09:00:00Z	b2fb2bf12c24	https://guardian-sample.test/planet-express-ad	quote_lock	accept	quote_locked_in_title
+2026-12-15T09:00:00Z	a299e438cdbd	https://bbc-sample.test/stark-rebrand	quote_lock	accept	quote_locked_in_summary
+2026-12-15T09:00:00Z	315e15f8decb	https://bbc-sample.test/pied-piper-ai-ad	quote_lock	accept	quote_locked_in_summary
+2026-12-15T09:00:00Z	989a6090fa16	https://guardian-sample.test/duff-beer-ad	quote_lock	accept	quote_locked_in_summary
+2026-12-15T09:00:00Z	4795cab50c90	https://bbc-sample.test/oscorp-gaffe	quote_lock	reject	quote_not_in_item
+2026-12-15T09:00:00Z	e5e97f98274e	https://guardian-sample.test/cyberdyne-chatbot	quote_lock	reject	quote_not_in_item
+2026-12-15T09:00:00Z	406c530006f6	https://guardian-sample.test/krusty-logo	quote_lock	reject	schema: cringe_score must be 1 to 5
+2026-12-15T09:00:00Z	?		quote_lock	drop	unknown_item_id: 147f336afe58
+2026-12-15T09:00:00Z	4795cab50c90	https://bbc-sample.test/oscorp-gaffe	quote_lock_retry	reject	quote_not_in_item
+2026-12-15T09:00:00Z	e5e97f98274e	https://guardian-sample.test/cyberdyne-chatbot	quote_lock_retry	reject	quote_not_in_item
+2026-12-15T09:00:00Z	406c530006f6	https://guardian-sample.test/krusty-logo	quote_lock_retry	reject	schema: cringe_score must be 1 to 5
+2026-12-15T09:00:00Z	4795cab50c90	https://bbc-sample.test/oscorp-gaffe	final	drop	rejected_after_retry: quote_not_in_item
+2026-12-15T09:00:00Z	e5e97f98274e	https://guardian-sample.test/cyberdyne-chatbot	final	drop	rejected_after_retry: quote_not_in_item
+2026-12-15T09:00:00Z	406c530006f6	https://guardian-sample.test/krusty-logo	final	drop	rejected_after_retry: schema: cringe_score must be 1 to 5

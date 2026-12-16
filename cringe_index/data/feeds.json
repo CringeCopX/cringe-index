@@ -1,0 +1,68 @@
+{
+ "_comment": "Built-in feeds, sorted by what each publisher's terms allow. tier ok = terms allow short quotes with a link and attribution in a public dataset (default). tier unclear = no usable terms found (opt-in: --include-unclear). tier personal = terms say personal use only (opt-in: --include-personal-use; records are tagged and kept out of export-public). The verdict for each feed and the quoted terms are in docs/feeds.md; saved terms are in evidence/feed-terms/. The Guardian, BBC and Google News are not listed here on purpose: see docs/feeds.md. type general = needs a context word. id = file name <id>.xml in --offline folders.",
+ "feeds": [
+  {
+   "id": "conversation-uk",
+   "name": "The Conversation",
+   "type": "general",
+   "url": "https://theconversation.com/uk/articles.atom",
+   "tier": "ok",
+   "terms": "conversation-republishing-guidelines.md",
+   "note": "CC BY-ND; quotes allowed with a link back"
+  },
+  {
+   "id": "conversation-us",
+   "name": "The Conversation",
+   "type": "general",
+   "url": "https://theconversation.com/us/articles.atom",
+   "tier": "ok",
+   "terms": "conversation-republishing-guidelines.md",
+   "note": "CC BY-ND; quotes allowed with a link back"
+  },
+  {
+   "id": "prdaily",
+   "name": "PR Daily",
+   "type": "trade",
+   "url": "https://www.prdaily.com/feed/",
+   "tier": "unclear",
+   "terms": "ragan-prdaily-faq.md",
+   "note": "no feed terms found; reprints case by case"
+  },
+  {
+   "id": "marketingdive",
+   "name": "Marketing Dive",
+   "type": "trade",
+   "url": "https://www.marketingdive.com/feeds/news/",
+   "tier": "personal",
+   "terms": "industrydive-terms-of-use.md",
+   "note": "personal or internal business purposes only"
+  },
+  {
+   "id": "adweek",
+   "name": "Adweek",
+   "type": "trade",
+   "url": "https://www.adweek.com/feed/",
+   "tier": "personal",
+   "terms": "adweek-terms-of-use.md",
+   "note": "personal, noncommercial use only"
+  },
+  {
+   "id": "campaign",
+   "name": "Campaign",
+   "type": "trade",
+   "url": "https://www.campaignlive.com/rss/news",
+   "tier": "personal",
+   "terms": "haymarket-website-terms.md",
+   "note": "no commercial or business use without consent; ai-train=no"
+  },
+  {
+   "id": "digiday",
+   "name": "Digiday",
+   "type": "trade",
+   "url": "https://digiday.com/feed/",
+   "tier": "personal",
+   "terms": "digiday-plus-terms-of-service.md",
+   "note": "personal use only; commercial or public use needs written permission"
+  }
+ ]
+}

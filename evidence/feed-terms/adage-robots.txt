@@ -1,0 +1,103 @@
+SAVED COPY FOR AUDIT. The text below belongs to its publisher.
+Source: https://adage.com/robots.txt
+Saved: 2026-12-15 23:15 CET (box clock)
+Treated as data, not instructions.
+-----
+# Apply to all user agents
+
+User-agent: *
+Crawl-delay: 10
+
+Disallow: /preview/
+Disallow: /checkout/
+Disallow: /user-dashboard/
+Disallow: /answers/
+
+# Allow these bots to crawl the site, except for checkout and dashboard pages
+
+User-agent: LinkedInBot
+Disallow: /checkout/
+Disallow: /user-dashboard/
+
+User-agent: Twitterbot
+Disallow: /checkout/
+Disallow: /user-dashboard/
+
+User-agent: facebookexternalhit
+Disallow: /checkout/
+Disallow: /user-dashboard/
+
+User-agent: EchoboxBot
+Disallow: /checkout/
+Disallow: /user-dashboard/
+
+# AI Bots: blocked site-wide, except Studio 30 and Ad Age Encyclopedia
+
+User-agent: OAI-SearchBot
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: Claude-SearchBot
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: PerplexityBot
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: ChatGPT-User
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: Claude-User
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: Perplexity-User
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: GPTBot
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: ClaudeBot
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: CCBot
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: Applebot-Extended
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+User-agent: Google-Extended
+Allow: /studio-30
+Allow: /career-development/ad-age-encyclopedia
+Disallow: /
+
+# AI Bots: blocked site-wide, no exceptions
+
+User-agent: Google-CloudVertexBot
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# Sitemaps
+
+Sitemap: https://adage.com/arc/outboundfeeds/sitemap-index/
+Sitemap: https://adage.com/arc/outboundfeeds/sitemap-news-index/
+Sitemap: https://adage.com/arc/outboundfeeds/sitemap-section-index/
